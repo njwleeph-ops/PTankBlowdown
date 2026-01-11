@@ -1,0 +1,4 @@
+check,error_pct,threshold,pass
+mass_conservation,7.382233251739812e-05,1.0,True
+isentropic_relation,7.579122514774402e-14,1.0,True
+ideal_gas_law,8.48861721654733e-14,1.0,True
